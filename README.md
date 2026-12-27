@@ -4,7 +4,7 @@
 Nikola Vorlová
 
 ## Popis projektu
-Cílem projektu je analyzovat vývoj mezd, cen potravin a HDP v České republice v letech 2006–2013 a odpovědět na zadané výzkumné otázky.
+Cílem projektu je analyzovat vývoj mezd, cen potravin a HDP v České republice v letech 2006–2018 a odpovědět na zadané výzkumné otázky.
 
 ## Použité tabulky
 ### Primární zdroje
